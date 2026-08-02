@@ -9,6 +9,19 @@
 
 ---
 
+## Completed Tasks
+
+| Task | Folder | Status |
+|------|--------|--------|
+| Reading a File with Console Output | `01-read-file` | ✅ Done |
+| Writing Console Input to File | `02-write-file` | ✅ Done |
+| Displaying Information about Files Stored in a Folder | `03-files-in-folder` | ✅ Done |
+| Copying a Directory | `04-copy-directory` | ✅ Done |
+| Building the CSS Bundle | `05-merge-styles` | ✅ Done |
+| Building an HTML Page from Components and Styles | `06-build-page` | ✅ Done |
+
+---
+
 ### Objectives:
 
 The main goal of this series of tasks is to understand the basics of working with the **Node.js** platform.
