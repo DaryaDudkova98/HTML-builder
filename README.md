@@ -2,6 +2,13 @@
 
 ---
 
+### What was done:
+- [x] Completed all subtasks
+- [x] Uploaded solutions to the repository
+- [x] Used Git commit conventions
+
+---
+
 ### Objectives:
 
 The main goal of this series of tasks is to understand the basics of working with the **Node.js** platform.
